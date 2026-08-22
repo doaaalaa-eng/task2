@@ -1,0 +1,41 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    width: 100%;
+}
+.all{
+    background-color:#0a1c2f;
+   
+}
+.first{
+    background-color:#305891;
+
+  width: 100%;
+
+}
+
+   .first div{
+  width: 49%;
+ display: inline-block;
+
+   }
+
+img{
+vertical-align: top;
+   display: inline-block;
+    width: 49%;
+   
+    margin-bottom: 3px;
+}
+.first div p{
+display: inline-block;
+
+    width: 49%;
+}
+h1{
+    color:#c89c3b
+}
+.startp{
+    color:#ffffff
+}
